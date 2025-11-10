@@ -65,3 +65,6 @@ clarinet check
 ## License
 
 MIT License
+
+## Deployment Notes
+This smart contract has been deployed and is ready for community use.
