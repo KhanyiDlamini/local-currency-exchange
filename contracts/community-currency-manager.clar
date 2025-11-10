@@ -76,7 +76,7 @@
       local-currency-balance: u0,
       stx-balance-deposited: u0,
       total-transactions: u0,
-      member-since: stacks-block-height
+      member-since: burn-block-height
     })
     (ok true)
   )
@@ -138,7 +138,7 @@
       to: recipient,
       amount: amount,
       transaction-type: "transfer",
-      timestamp: stacks-block-height
+      timestamp: burn-block-height
     })
     (var-set next-transaction-id (+ transaction-id u1))
     (ok transaction-id)
@@ -158,7 +158,7 @@
       verified: false,
       accepts-local-currency: true,
       total-sales: u0,
-      registered-at: stacks-block-height
+      registered-at: burn-block-height
     })
     (var-set next-merchant-id (+ merchant-id u1))
     (ok merchant-id)
